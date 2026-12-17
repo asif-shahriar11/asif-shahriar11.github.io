@@ -55,6 +55,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-survey-paper-on-agentic-security-has-been-accepted-for-publication-in-tmlr",
           title: 'Our survey paper on Agentic Security has been accepted for publication in TMLR!...',
           description: "",
+          section: "News",},{id: "news-my-first-authored-paper-agenttell-behavioural-side-channel-leakage-in-browser-use-agents-has-been-accepted-in-iclr-2027",
+          title: 'My first-authored paper AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents has been accepted...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
