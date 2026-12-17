@@ -54,7 +54,7 @@ In this work, we present the first systematic investigation of cognitive heurist
 ---
 
 ### AgentTell: Behavioural Side-Channel Leakage in Browser-Use Agents
-***Under review, ICLR 2027.*** <br>
+***International Conference on Learning Representations (ICLR 2027)*** <br>
 **Supervisor(s):** [Dr. Rizwan Parvez (QCRI)](https://elmi.hbku.edu.qa/en/persons/md-rizwan-parvez)
 
 <p style="margin-top:1em;"></p>
