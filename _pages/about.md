@@ -35,11 +35,11 @@ latest_posts:
 
 Hi! My name is Asif Shahriar. I am currently working as a Lecturer in the [CSE department](https://cse.sds.bracu.ac.bd/) of [BRAC University](https://www.bracu.ac.bd/). I am also working as a **remote research intern** at **PurSec Lab, Purdue University**, under the supervision of **Prof. Berkay Celik.** I completed my B.Sc. (with Honours) in CSE from [Bangladesh University of Engineering and Technology (BUET)](https://cse.buet.ac.bd/) in 2024. 
 
-My research sits at the intersection of **security** and **AI**. I work on **applying foundation models to security analysis tasks**, such as automated vulnerability detection and protocol analysis. I also study the **behavioral security of LLMs and LLM agents**, with particular emphasis on failure modes that emerge from an agent's interaction history and framing rather than explicit malicious input. Outside of security, I enjoy working on core model architectures for task-specific goals, and investigating the trustworthiness of foundation models. My research has been published in [IEEE Symposium on Security and Privacy](https://www.computer.org/csdl/proceedings-article/sp/2027/553600b467/2lvCVgdcSac), [ICLR 2027](https://openreview.net/forum?id=YQeWgbsnPt), [IEEE Transactions on Information Forensics and Security (TIFS)](https://ieeexplore.ieee.org/document/11072222) and [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1312/).
+My research sits at the intersection of **security** and **AI**. I work on **applying foundation models to security analysis tasks**, such as automated vulnerability detection and protocol analysis. I also study the **behavioral security of autonomous LLM agents**, focusing on **non-adversarial threats** where accumulated interaction history and contextual framing lead agents to take unsafe actions, even without adversarial instructions or malicious inputs. Outside of security, I enjoy working on core model architectures for task-specific goals, and investigating the trustworthiness of foundation models. My research has led to first-authored publications in [IEEE S&P 2027](https://www.computer.org/csdl/proceedings-article/sp/2027/553600b467/2lvCVgdcSac), [ICLR 2027](https://openreview.net/forum?id=YQeWgbsnPt), [IEEE Transactions on Information Forensics and Security (TIFS)](https://ieeexplore.ieee.org/document/11072222), [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.1312/) and [TMLR](https://openreview.net/pdf?id=Od4ZnAUv9T)
 
-I have also served as a peer reviewer for [EMNLP 2026](https://2026.emnlp.org/), [IEEE Transactions on Cybernetics](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036) and [Cybersecurity (Springer)](https://link.springer.com/journal/42400).
+I have served as a peer reviewer for [EMNLP 2026](https://2026.emnlp.org/), [IEEE Transactions on Cybernetics](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6221036) and [Cybersecurity (Springer)](https://link.springer.com/journal/42400).
 
-I am grateful to all the mentors and supervisors who have guided and supported me throughout my academic and research journey. I believe in _“persistence until improvement”_, even if it requires going the extra mile – and hope my students would, too.
+I am grateful to all the mentors and supervisors who have guided and supported me throughout my academic and research journey. I believe in _“persistence until improvement”_, even if it requires going the extra mile.
 
 
 If you'd like to get in touch, please drop me an email.
@@ -52,10 +52,10 @@ If you'd like to get in touch, please drop me an email.
 
 ### Research Interests
 
-- Computer security, AI security, Agentic security
+- Computer security, AI security, Behavioural security in autonomus agents
 
 - Trustworthy AI, Human factors in security
 
-To portray the core themes of my research, here is a wordle generated from the introductions of my peer-reviewerd papers and arXiv preprints.
+To portray the core themes of my research, here is a wordle generated from the introductions of my peer-reviewerd papers.
 
 ![Key research themes](/assets/img/research_wordcloud_200.png){:.img-fluid .rounded .shadow-sm width="800"} <br>
